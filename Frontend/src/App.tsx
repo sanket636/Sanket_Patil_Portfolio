@@ -242,8 +242,7 @@ export default function App() {
             </h1>
 
             <p className="hero-description">
-              I build with <em>Python</em>, explore <em>Generative AI</em>, and
-              turn ideas into useful digital experiences.
+              I build with Python, engineer AI-powered solutions, and transform ideas into meaningful digital experiences.
             </p>
 
            <div className="hero-meta">
@@ -353,23 +352,18 @@ export default function App() {
                   <span className="serif-accent">execution.</span>
                 </>
               }
-              copy="A computer science graduate who likes understanding how things work—and making them work."
+              copy="A computer science graduate who enjoys understanding how technology works—and turning ideas into practical solutions."
             />
 
             <div className="about-content">
               <p className="lead-copy">
-                Hi, I'm Sanket Patil, a Computer Science graduate and
-                Generative AI Intern based in Pune, Maharashtra. I'm interested
-                in Python development, Artificial Intelligence, Machine
-                Learning, Generative AI, Data Analytics, Data Engineering, and
-                Full-Stack Development.
+                Hi, I'm Sanket Patil, a Computer Science graduate and Generative AI Intern based in Pune, Maharashtra. My interests span Python Development, Artificial Intelligence, Machine Learning, Generative AI, Data Analytics, Data Engineering, and Full-Stack Development.
               </p>
 
               <p>
-                I enjoy exploring new technologies, developing practical
-                applications, and building intelligent software solutions.
-                I’m continuously improving my technical skills through
-                hands-on projects and professional learning.
+                I enjoy building practical applications, exploring emerging technologies, integrating AI into software solutions, and solving real-world problems. I continuously strengthen my technical skills through hands-on projects, experimentation, and professional learning.
+
+
               </p>
 
               <div className="about-facts">
@@ -408,7 +402,7 @@ export default function App() {
                   A growing <span className="serif-accent">toolkit.</span>
                 </>
               }
-              copy="A transparent view of the technologies I work with, know the basics of, or am actively learning."
+              copy="My technical toolkit spans Python development, Full-Stack Engineering, Generative AI, Machine Learning, and Data Analytics. I continuously expand my skills by building projects, exploring modern tools, and applying technology to solve real-world problems."
             />
 
             <div className="skill-controls">
@@ -520,7 +514,7 @@ export default function App() {
                   <span className="serif-accent">doing.</span>
                 </>
               }
-              copy="Professional experience focused on practical AI workflows and reliable implementation."
+              copy="Developing practical experience in Python Full-Stack Development and Generative AI through hands-on projects, LLM integrations, RAG workflows, backend development, and continuous learning. Focused on building reliable applications and solving real-world technical challenges."
             />
 
             <article className="experience-card">
@@ -596,7 +590,10 @@ export default function App() {
                     Ideas into <span className="serif-accent">interfaces.</span>
                   </>
                 }
-                copy="A mix of project work and concepts I want to develop. Status labels distinguish what exists from what is still planned."
+                copy=" A showcase of my hands-on projects across Python Full-Stack
+  Development, Generative AI, Machine Learning, and Business
+  Intelligence. Explore real-world applications, AI-powered
+  solutions, and data-driven systems built using modern technologies."
               />
 
               <a
@@ -881,7 +878,7 @@ export default function App() {
                   <span className="serif-accent">foundation.</span>
                 </>
               }
-              copy="The academic background behind my interest in software and intelligent systems."
+              copy="A Computer Science graduate with a foundation in programming, software development, databases, and problem-solving. Passionate about applying technical knowledge to build practical software solutions and exploring emerging technologies in AI and intelligent systems."
             />
 
             <article className="education-card">
@@ -900,12 +897,12 @@ export default function App() {
                 <div className="education-stats">
                   <div>
                     <span>FINAL PERCENTAGE</span>
-                    <b>67.43%</b>
+                    <b>67.38%</b>
                   </div>
 
                   <div>
                     <span>CGPA</span>
-                    <b>8.14</b>
+                    <b>8.15</b>
                   </div>
                 </div>
               </div>
@@ -937,7 +934,7 @@ export default function App() {
                       <span className="serif-accent">Keep learning.</span>
                     </>
                   }
-                  copy="Course names are listed from the learning record provided. Add credential links and completion dates after verifying each certificate."
+                  copy="A collection of professional certifications and specialized courses covering Cloud Computing, Generative AI, and modern development technologies. Each learning experience strengthens my technical knowledge and helps me stay updated with evolving industry trends."
                 />
 
                 <div className="credential-note">
